@@ -1,0 +1,43 @@
+{
+  "model_name": "test_trainer",
+  "model_version": 1,
+  "timestamp": "20260416_155719",
+  "best_features": [
+    "volume_ma_ratio",
+    "cci",
+    "obv",
+    "bb_position",
+    "bb_middle",
+    "rsi",
+    "macd_histogram",
+    "roc",
+    "stoch_k",
+    "bb_upper",
+    "macd",
+    "bb_width",
+    "momentum_10",
+    "momentum_5",
+    "bb_lower"
+  ],
+  "feature_importance": {
+    "volume_ma_ratio": 0.21448614590751994,
+    "cci": 0.1347853931955927,
+    "bb_position": 0.1312421522568338,
+    "rsi": 0.09163693693511721,
+    "obv": 0.06872016416574443,
+    "bb_middle": 0.06145775610289659,
+    "bb_lower": 0.04760656145346616,
+    "macd_histogram": 0.046653678412366825,
+    "bb_width": 0.041177204879223786,
+    "bb_upper": 0.039661919486017425,
+    "stoch_k": 0.03834495705992342,
+    "roc": 0.02725732073801707,
+    "momentum_5": 0.026368308203388553,
+    "momentum_10": 0.01653963774966527,
+    "macd": 0.01406186345422684
+  },
+  "performance": {
+    "accuracy": 0.9375,
+    "auc": 0.7925925925925926
+  }
+}

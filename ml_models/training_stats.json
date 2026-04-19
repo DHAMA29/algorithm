@@ -1,0 +1,14 @@
+{
+  "total_training_samples": 1152,
+  "total_test_samples": 288,
+  "training_runs": 2,
+  "last_accuracy": 0.9613774733637748,
+  "last_auc": 0.9703185359060288,
+  "backtest_trades": 2,
+  "backtest_wins": 2,
+  "backtest_losses": 0,
+  "backtest_winrate": 100.0,
+  "backtest_pnl": 6341.250588675015,
+  "model_version": 4,
+  "timestamp": "2026-04-19T09:29:27.606017"
+}

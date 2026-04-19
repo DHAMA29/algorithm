@@ -1,0 +1,36 @@
+{
+  "model_name": "production_trader",
+  "model_version": 1,
+  "timestamp": "20260419_083922",
+  "best_features": [
+    "STXUSDT_momentum",
+    "VETUUSDT_momentum",
+    "UNIUSDT_high",
+    "UNIUSDT_close",
+    "UNIUSDT_macd",
+    "UNIUSDT_signal",
+    "UNIUSDT_sma",
+    "UNIUSDT_bb_std",
+    "UNIUSDT_bb_upper",
+    "UNIUSDT_bb_lower",
+    "UNIUSDT_tr",
+    "UNIUSDT_atr",
+    "UNIUSDT_momentum"
+  ],
+  "feature_importance": {
+    "VETUUSDT_momentum": 0.24783835863379775,
+    "STXUSDT_momentum": 0.2455966348329828,
+    "UNIUSDT_momentum": 0.09150708333263295,
+    "UNIUSDT_bb_std": 0.06137467541114838,
+    "UNIUSDT_close": 0.05418687696602302,
+    "UNIUSDT_high": 0.04948416756379235,
+    "UNIUSDT_atr": 0.04872471394210044,
+    "UNIUSDT_sma": 0.04607533069490919,
+    "UNIUSDT_bb_upper": 0.04126942197194321,
+    "UNIUSDT_tr": 0.04039739233281528,
+    "UNIUSDT_macd": 0.027043250890549323,
+    "UNIUSDT_bb_lower": 0.025323358238487362,
+    "UNIUSDT_signal": 0.021178735188817997
+  },
+  "performance": {}
+}

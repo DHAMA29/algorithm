@@ -1,0 +1,40 @@
+{
+  "model_name": "production_trader",
+  "model_version": 1,
+  "timestamp": "20260416_182640",
+  "best_features": [
+    "BNBUSDT_open",
+    "BNBUSDT_high",
+    "BNBUSDT_low",
+    "BNBUSDT_close",
+    "BNBUSDT_volume",
+    "BNBUSDT_rsi",
+    "BNBUSDT_macd",
+    "BNBUSDT_signal",
+    "BNBUSDT_sma",
+    "BNBUSDT_bb_std",
+    "BNBUSDT_bb_upper",
+    "BNBUSDT_bb_lower",
+    "BNBUSDT_tr",
+    "BNBUSDT_atr",
+    "BNBUSDT_momentum"
+  ],
+  "feature_importance": {
+    "BNBUSDT_rsi": 0.46633258720345006,
+    "BNBUSDT_volume": 0.10179023360995948,
+    "BNBUSDT_bb_lower": 0.05843463562118962,
+    "BNBUSDT_momentum": 0.05563494412795844,
+    "BNBUSDT_sma": 0.0414895242422588,
+    "BNBUSDT_close": 0.038220512281151066,
+    "BNBUSDT_atr": 0.032506032548817315,
+    "BNBUSDT_bb_upper": 0.032129034819582465,
+    "BNBUSDT_bb_std": 0.03170817997292687,
+    "BNBUSDT_low": 0.028997229954930006,
+    "BNBUSDT_macd": 0.0277522050024947,
+    "BNBUSDT_tr": 0.027155232302797247,
+    "BNBUSDT_open": 0.02253207769703817,
+    "BNBUSDT_signal": 0.01797048609644446,
+    "BNBUSDT_high": 0.01734708451900135
+  },
+  "performance": {}
+}

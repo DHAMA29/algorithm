@@ -1,0 +1,36 @@
+{
+  "model_name": "production_trader",
+  "model_version": 1,
+  "timestamp": "20260419_081814",
+  "best_features": [
+    "UNIUSDT_momentum",
+    "FTMUSDT_momentum",
+    "XRPUSDT_macd",
+    "XRPUSDT_signal",
+    "XRPUSDT_sma",
+    "XRPUSDT_bb_std",
+    "XRPUSDT_bb_upper",
+    "XRPUSDT_bb_lower",
+    "XRPUSDT_atr",
+    "XRPUSDT_momentum",
+    "LINKUSDT_macd",
+    "LINKUSDT_signal",
+    "LINKUSDT_momentum"
+  ],
+  "feature_importance": {
+    "UNIUSDT_momentum": 0.3121304739252325,
+    "FTMUSDT_momentum": 0.1655501463984607,
+    "LINKUSDT_momentum": 0.10131066498791749,
+    "LINKUSDT_macd": 0.0776133340452918,
+    "LINKUSDT_signal": 0.060586840883562365,
+    "XRPUSDT_atr": 0.0578165471624562,
+    "XRPUSDT_bb_upper": 0.05676483549861675,
+    "XRPUSDT_bb_lower": 0.04345997419459285,
+    "XRPUSDT_bb_std": 0.03124984396502364,
+    "XRPUSDT_sma": 0.030914364684966205,
+    "XRPUSDT_momentum": 0.02826162945146049,
+    "XRPUSDT_macd": 0.022215938868421256,
+    "XRPUSDT_signal": 0.012125405933997708
+  },
+  "performance": {}
+}

@@ -1,0 +1,39 @@
+{
+  "model_name": "production_trader",
+  "model_version": 1,
+  "timestamp": "20260419_083039",
+  "best_features": [
+    "ETHUSDT_macd",
+    "ETHUSDT_signal",
+    "ETHUSDT_sma",
+    "ETHUSDT_bb_std",
+    "ETHUSDT_bb_upper",
+    "ETHUSDT_bb_lower",
+    "ETHUSDT_tr",
+    "ETHUSDT_atr",
+    "ETHUSDT_momentum",
+    "MATICUSDT_macd",
+    "MATICUSDT_signal",
+    "MATICUSDT_bb_lower",
+    "MATICUSDT_momentum"
+  ],
+  "feature_importance": {
+    "ETHUSDT_bb_upper": 0.17462933739627076,
+    "ETHUSDT_sma": 0.12519987679338954,
+    "ETHUSDT_bb_std": 0.10565085563403336,
+    "MATICUSDT_bb_lower": 0.07881537664916977,
+    "ETHUSDT_bb_lower": 0.07656413623933424,
+    "ETHUSDT_momentum": 0.07619774057888912,
+    "MATICUSDT_momentum": 0.07426558885166747,
+    "ETHUSDT_signal": 0.06864222858469662,
+    "ETHUSDT_atr": 0.06714561305207034,
+    "ETHUSDT_macd": 0.0446548010832769,
+    "MATICUSDT_macd": 0.042854504067445044,
+    "MATICUSDT_signal": 0.03561246745774669,
+    "ETHUSDT_tr": 0.029767473612010313
+  },
+  "performance": {
+    "accuracy": 0.948820395738204,
+    "auc": 0.9734856872905502
+  }
+}

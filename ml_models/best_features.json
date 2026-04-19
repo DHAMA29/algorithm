@@ -1,0 +1,17 @@
+[
+  "rsi",
+  "macd",
+  "macd_signal",
+  "macd_histogram",
+  "bb_position",
+  "atr",
+  "volume_ma_ratio",
+  "momentum_5",
+  "momentum_10",
+  "stoch_k",
+  "stoch_d",
+  "cci",
+  "adx",
+  "roc",
+  "obv"
+]

@@ -1,0 +1,39 @@
+{
+  "model_name": "production_trader",
+  "model_version": 1,
+  "timestamp": "20260419_080447",
+  "best_features": [
+    "VETUUSDT_momentum",
+    "ETHUSDT_momentum",
+    "LINKUSDT_macd",
+    "LINKUSDT_signal",
+    "LINKUSDT_sma",
+    "LINKUSDT_bb_std",
+    "LINKUSDT_bb_upper",
+    "LINKUSDT_bb_lower",
+    "LINKUSDT_atr",
+    "LINKUSDT_momentum",
+    "BNBUSDT_macd",
+    "BNBUSDT_signal",
+    "BNBUSDT_momentum"
+  ],
+  "feature_importance": {
+    "VETUUSDT_momentum": 0.3121304739252325,
+    "ETHUSDT_momentum": 0.1655501463984607,
+    "BNBUSDT_momentum": 0.10131066498791749,
+    "BNBUSDT_macd": 0.0776133340452918,
+    "BNBUSDT_signal": 0.060586840883562365,
+    "LINKUSDT_atr": 0.0578165471624562,
+    "LINKUSDT_bb_upper": 0.05676483549861675,
+    "LINKUSDT_bb_lower": 0.04345997419459285,
+    "LINKUSDT_bb_std": 0.03124984396502364,
+    "LINKUSDT_sma": 0.030914364684966205,
+    "LINKUSDT_momentum": 0.02826162945146049,
+    "LINKUSDT_macd": 0.022215938868421256,
+    "LINKUSDT_signal": 0.012125405933997708
+  },
+  "performance": {
+    "accuracy": 0.948820395738204,
+    "auc": 0.9734856872905502
+  }
+}

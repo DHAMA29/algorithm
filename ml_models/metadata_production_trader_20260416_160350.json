@@ -1,0 +1,43 @@
+{
+  "model_name": "production_trader",
+  "model_version": 1,
+  "timestamp": "20260416_160350",
+  "best_features": [
+    "volume_ma_ratio",
+    "rsi",
+    "bb_position",
+    "cci",
+    "stoch_k",
+    "roc",
+    "momentum_10",
+    "momentum_20",
+    "stoch_d",
+    "momentum_5",
+    "bb_width",
+    "macd_histogram",
+    "obv",
+    "bb_lower",
+    "bb_upper"
+  ],
+  "feature_importance": {
+    "volume_ma_ratio": 0.540698205640976,
+    "rsi": 0.16869312234086106,
+    "bb_position": 0.07533044841954897,
+    "roc": 0.04742633199304,
+    "stoch_k": 0.042194809513404444,
+    "cci": 0.03496743884437671,
+    "macd_histogram": 0.023801115718939142,
+    "momentum_10": 0.018542699182996183,
+    "stoch_d": 0.016968594535341643,
+    "momentum_20": 0.015867913355599596,
+    "bb_width": 0.00663524976995919,
+    "momentum_5": 0.004449403438991401,
+    "bb_upper": 0.00222013258869389,
+    "obv": 0.0012446224590976695,
+    "bb_lower": 0.000959912198174099
+  },
+  "performance": {
+    "accuracy": 0.9490106544901066,
+    "auc": 0.971513353115727
+  }
+}

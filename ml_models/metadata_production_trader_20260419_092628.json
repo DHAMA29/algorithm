@@ -1,0 +1,36 @@
+{
+  "model_name": "production_trader",
+  "model_version": 2,
+  "timestamp": "20260419_092628",
+  "best_features": [
+    "FTMUSDT_momentum",
+    "BTCUSDT_bb_lower",
+    "BTCUSDT_momentum",
+    "DOGEUSDT_high",
+    "DOGEUSDT_low",
+    "DOGEUSDT_close",
+    "DOGEUSDT_macd",
+    "DOGEUSDT_sma",
+    "DOGEUSDT_bb_upper",
+    "DOGEUSDT_momentum",
+    "ARBUSDT_open",
+    "ARBUSDT_bb_std",
+    "ARBUSDT_atr"
+  ],
+  "feature_importance": {
+    "BTCUSDT_momentum": 0.2259595105565601,
+    "FTMUSDT_momentum": 0.19008601074487289,
+    "DOGEUSDT_low": 0.10989070995720539,
+    "DOGEUSDT_close": 0.09062697384933681,
+    "DOGEUSDT_macd": 0.07521186374841995,
+    "DOGEUSDT_momentum": 0.0747992213416968,
+    "ARBUSDT_open": 0.05381733304298446,
+    "DOGEUSDT_bb_upper": 0.04456324351746617,
+    "BTCUSDT_bb_lower": 0.04015009126297568,
+    "DOGEUSDT_high": 0.03740342994159701,
+    "DOGEUSDT_sma": 0.029752029248820658,
+    "ARBUSDT_bb_std": 0.017039373683235715,
+    "ARBUSDT_atr": 0.010700209104828405
+  },
+  "performance": {}
+}

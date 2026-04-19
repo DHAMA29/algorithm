@@ -1,0 +1,41 @@
+{
+  "model_name": "production_trader",
+  "model_version": 2,
+  "timestamp": "20260419_082017",
+  "best_features": [
+    "volume_ma_ratio",
+    "rsi",
+    "bb_position",
+    "cci",
+    "stoch_k",
+    "roc",
+    "momentum_10",
+    "momentum_20",
+    "stoch_d",
+    "momentum_5",
+    "bb_width",
+    "macd_histogram",
+    "obv",
+    "bb_lower",
+    "bb_upper"
+  ],
+  "feature_importance": {
+    "XRPUSDT_momentum": 0.3121304739252325,
+    "LINKUSDT_momentum": 0.1655501463984607,
+    "ARUSDT_momentum": 0.10131066498791749,
+    "ARUSDT_macd": 0.0776133340452918,
+    "ARUSDT_signal": 0.060586840883562365,
+    "STXUSDT_atr": 0.0578165471624562,
+    "STXUSDT_bb_upper": 0.05676483549861675,
+    "STXUSDT_bb_lower": 0.04345997419459285,
+    "STXUSDT_bb_std": 0.03124984396502364,
+    "STXUSDT_sma": 0.030914364684966205,
+    "STXUSDT_momentum": 0.02826162945146049,
+    "STXUSDT_macd": 0.022215938868421256,
+    "STXUSDT_signal": 0.012125405933997708
+  },
+  "performance": {
+    "accuracy": 0.948820395738204,
+    "auc": 0.9734856872905502
+  }
+}

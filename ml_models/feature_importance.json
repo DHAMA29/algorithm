@@ -1,0 +1,86 @@
+[
+  {
+    "feature": "volume_ma_ratio",
+    "mi_score": 0.056639011583632604
+  },
+  {
+    "feature": "rsi",
+    "mi_score": 0.03276447591485221
+  },
+  {
+    "feature": "bb_position",
+    "mi_score": 0.02231340381445923
+  },
+  {
+    "feature": "cci",
+    "mi_score": 0.019781732560456566
+  },
+  {
+    "feature": "stoch_k",
+    "mi_score": 0.015984916826520923
+  },
+  {
+    "feature": "roc",
+    "mi_score": 0.014707826094113585
+  },
+  {
+    "feature": "momentum_10",
+    "mi_score": 0.011797124169737883
+  },
+  {
+    "feature": "momentum_20",
+    "mi_score": 0.008293818322080426
+  },
+  {
+    "feature": "stoch_d",
+    "mi_score": 0.008092657632639
+  },
+  {
+    "feature": "momentum_5",
+    "mi_score": 0.006808960907851214
+  },
+  {
+    "feature": "bb_width",
+    "mi_score": 0.004931638693339346
+  },
+  {
+    "feature": "macd_histogram",
+    "mi_score": 0.004013292244382294
+  },
+  {
+    "feature": "obv",
+    "mi_score": 0.002586653167526487
+  },
+  {
+    "feature": "bb_lower",
+    "mi_score": 0.002465411455897293
+  },
+  {
+    "feature": "bb_upper",
+    "mi_score": 0.00234100915082025
+  },
+  {
+    "feature": "bb_middle",
+    "mi_score": 0.002120974213594362
+  },
+  {
+    "feature": "macd",
+    "mi_score": 0.0018516792804323945
+  },
+  {
+    "feature": "macd_signal",
+    "mi_score": 0.00154057313823186
+  },
+  {
+    "feature": "adx",
+    "mi_score": 0.0015035123123119387
+  },
+  {
+    "feature": "ad_line",
+    "mi_score": 0.0009255480018632856
+  },
+  {
+    "feature": "atr",
+    "mi_score": 0.0006589744656488872
+  }
+]
